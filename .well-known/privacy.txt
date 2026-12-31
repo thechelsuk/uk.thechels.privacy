@@ -1,0 +1,8 @@
+# Privacy
+Effective: 2026-12-31
+Site: https://privacy.thechels.uk/
+Policy: https://privacy.thechels.uk/
+
+This site has no accounts, advertising, analytics or forms.
+
+Questions: privacy@thechels.uk

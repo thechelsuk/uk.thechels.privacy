@@ -1,0 +1,18 @@
+# thechelsuk privacy
+
+> The privacy policy for every thechelsuk app and browser extension: what each one stores, where it goes and who can see it.
+
+- [General policy](https://privacy.thechels.uk/): what applies to every app, contacting us and your rights
+- [Dasher](https://privacy.thechels.uk/#dasher): your iCloud, Apple Weather, feeds and GitHub
+- [EngMan](https://privacy.thechels.uk/#engman): your iPhone and your iCloud
+- [Hiyd](https://privacy.thechels.uk/#hiyd): your iCloud Drive, and GitHub if you publish
+- [Lansdown Foundry](https://privacy.thechels.uk/#lansdownfoundry): your devices and your iCloud Drive
+- [Mltply](https://privacy.thechels.uk/#mltply): your child’s device only
+- [Nuchronic](https://privacy.thechels.uk/#nuchronic): your iPhone or iPad only
+- [Opiuml](https://privacy.thechels.uk/#opiuml): your iCloud, podcast hosts, and our server if you turn on instant updates
+- [OPMLMan](https://privacy.thechels.uk/#opmlman): your iCloud, and the feeds you check
+- [ShortKeys](https://privacy.thechels.uk/#shortkeys): your device, and your iCloud if you sync
+- [Sticker Pack](https://privacy.thechels.uk/#stickers): nothing is stored or sent
+- [Tomoz](https://privacy.thechels.uk/#tomoz): your device, and your iCloud for affirmations
+- [Unsettled](https://privacy.thechels.uk/#unsettled): your iPhone only
+- [RedemptionX](https://privacy.thechels.uk/#redemptionx): your browser, and Reddit
