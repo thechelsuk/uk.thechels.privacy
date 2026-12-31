@@ -1,15 +1,16 @@
 # uk.thechels.privacy
 
-The privacy policy for every thechelsuk app and extension, at [privacy.thechels.uk](https://privacy.thechels.uk). Plain HTML and CSS on GitHub Pages,
-in one page, with no build step.
+The privacy policy for every thechelsuk app and extension, at [privacy.thechels.uk](https://privacy.thechels.uk).
+Plain HTML and CSS on GitHub Pages, in one page, with no build step.
 
-- `index.html`: the whole policy: what applies to every app, then a section for each one
+- `index.html`: the whole policy: what applies to every app, the list of apps, then a section for each one
 - `styles.css`: the only stylesheet
 - `theme.js`: the light and dark switcher in the header. It keeps the choice in the browser's local storage
 - `fonts/`: the thechelsuk typeface, from `uk.thechels`
 - `images/`: the app icons, the avatar in the header, the site icon and the share image
 
-Each app links to its own section, such as [privacy.thechels.uk/#opiuml](https://privacy.thechels.uk/#opiuml), so a section's `id` must never change.
+Each app links to its own section, such as [privacy.thechels.uk/#opiuml](https://privacy.thechels.uk/#opiuml),
+so a section's `id` must never change.
 
 ## Changing the policy
 
