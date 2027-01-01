@@ -9,8 +9,8 @@ Plain HTML and CSS on GitHub Pages, in one page, with no build step.
 - `fonts/`: the thechelsuk typeface, from `uk.thechels`
 - `images/`: the app icons, the avatar in the header, the site icon and the share image
 
-Each app links to its own section, such as [privacy.thechels.uk/#opiuml](https://privacy.thechels.uk/#opiuml),
-so a section's `id` must never change.
+Link to it as [privacy.thechels.uk](https://privacy.thechels.uk/) from every app, site and App Store listing, never to an
+app's own section. Jumping to a section skips the part at the top that applies to every app.
 
 ## Changing the policy
 
